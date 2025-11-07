@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactiva - Chat con IA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Chat Interactivo</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="que-es-ia.html">¿Qué es la IA?</a></li>
+        <li><a href="caracteristicas.html">Características</a></li>
+        <li><a href="interactiva.html" class="active">Interactiva</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content chat-main">
+    <div class="chat-container">
+      <div id="chat-output"></div>
+      <div class="input-area">
+        <input type="text" id="user-input" placeholder="Escribe tu mensaje aquí..." autocomplete="off" />
+        <button onclick="sendMessage()">Enviar</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Sitio sobre Inteligencia Artificial</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
